@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Harmoni - Mood Based Music Player</title>
+  <link rel="stylesheet" href="harmony.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <img src="logo.png" alt="Harmoni Logo" />
+      <h1>Harmoni</h1>
+    </div>
+
+    <div id="chatbox">
+      <div class="chat-header">🎧 Harmoni Chatbot</div>
+      <div id="chat-content"></div>
+      <input type="text" id="userInput" placeholder="Tell me how you feel..." />
+    </div>
+
+    <div class="player">
+      <div id="currentSong">No song playing</div>
+      <div id="songList"></div>
+
+      <div class="controls">
+        <i class="fas fa-backward" id="previous"></i>
+        <i class="fas fa-play-circle" id="masterPlay"></i>
+        <i class="fas fa-forward" id="next"></i>
+        <i class="fas fa-random" id="shuffle"></i>
+        <i class="fas fa-redo" id="repeat"></i>
+        <input type="range" id="myProgressBar" value="0" />
+        <input type="range" id="volumeBar" min="0" max="1" step="0.01" value="0.5" />
+      </div>
+    </div>
+
+    <div id="loading">Loading...</div>
+    <div id="gif" style="opacity:0;"><img src="playing.gif" alt="Playing..." /></div>
+  </div>
+
+  <script src="harmony.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(145deg, #1e1e2f, #111119);
+    color: white;
+    overflow-x: hidden;
+  }
+  
+  .container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+  }
+  
+  .logo img {
+    height: 60px;
+  }
+  
+  h1 {
+    font-size: 2.5rem;
+    color: #00ffc8;
+  }
+  
+  #chatbox {
+    background: #222;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .chat-header {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #00ffc8;
+  }
+  
+  #chat-content {
+    height: 100px;
+    overflow-y: auto;
+    background: #111;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+  }
+  
+  #userInput {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+  }
+  
+  .player {
+    background: #1a1a2e;
+    padding: 15px;
+    border-radius: 10px;
+  }
+  
+  #currentSong {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+  }
+  
+  .songItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #29293d;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+  }
+  
+  .songItem img {
+    width: 50px;
+    border-radius: 8px;
+  }
+  
+  .songName {
+    flex: 1;
+    margin-left: 10px;
+  }
+  
+  .controls {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .controls i {
+    font-size: 25px;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+  
+  .controls i:hover {
+    transform: scale(1.2);
+    color: #00ffc8;
+  }
+  
+  #myProgressBar,
+  #volumeBar {
+    width: 90%;
+    margin-top: 10px;
+  }
+  
+  #loading {
+  
+    text-align: center;
+    color: #00ffc8;
+  }
+  
+  #gif {
+    text-align: center;
+    margin-top: 10px;
+  }
+  
